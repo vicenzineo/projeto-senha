@@ -17,9 +17,9 @@ int main()
         std::getline(std::cin, entrada);
 
         std::stringstream ss(entrada);
-        char sobra;
+        char caractere_extra;
 
-        if((ss >> tamanho_senha) && !(ss >> sobra) && tamanho_senha > 0)
+        if((ss >> tamanho_senha) && !(ss >> caractere_extra) && tamanho_senha > 0)
         {
             break;
         }
